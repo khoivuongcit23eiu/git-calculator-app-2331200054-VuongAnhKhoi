@@ -1,0 +1,19 @@
+﻿node.exe : PASS tests/calculator.test.js (5.034 s)
+At line:1 char:1
++ & "D:\NodeJS/node.exe" "D:\NodeJS/node_modules/npm/bin/npm-cli.js" te ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (PASS tests/calculator.test.js (5.034 s):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  compute
+    ΓêÜ adds (2 ms)
+    ΓêÜ subs
+    ΓêÜ multiplies
+    ΓêÜ divides
+    ΓêÜ divide by zero (1 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       5 passed, 5 total
+Snapshots:   0 total
+Time:        6.185 s
+Ran all test suites.
